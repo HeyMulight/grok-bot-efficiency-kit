@@ -57,7 +57,7 @@ python -m grok_kit watch --send-webhook
 把仓库的 `SKILL.md` 提供给具备相应文件与运行能力的 AI，或在支持 GitHub / Agent Skills 安装流程的环境中安装。可以尝试社区通行的命令：
 
 ```bash
-npx skills add 0xMulight/grok-bot-efficiency-kit
+npx skills add HeyMulight/grok-bot-efficiency-kit
 ```
 
 这只负责把 Skill 说明提供给兼容环境。**它不会自动在 Grok Bot 的云端安装 Python，也不会自动替你运行本地脚本、连接桌面、开通Webhook或授权第三方应用。** Grok Bot 侧可能需要按照 Connect apps / Private skills 的实际可用界面单独配置。

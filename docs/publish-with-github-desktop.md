@@ -4,17 +4,17 @@
 
 ## 选择GitHub Desktop
 
-1. 安装或打开 [GitHub Desktop](https://desktop.github.com/)，登录自己的 `0xMulight` GitHub账号。
+1. 安装或打开 [GitHub Desktop](https://desktop.github.com/)，登录自己的 `HeyMulight` GitHub账号。
 2. 下载并解压 `grok-bot-efficiency-kit.zip`，得到同名文件夹，里面应当直接看到 `README.md`、`SKILL.md`、`grok_kit`、`docs`、`启动工具.bat`，不要多包一层空目录。
 3. 在GitHub Desktop选择 `File → Add Local Repository...`，指向解压后的文件夹。
 4. 如果提示 **This directory does not appear to be a Git repository**，点 **Create a repository here**，选择名称 `grok-bot-efficiency-kit`，描述见下文。
-5. 完成后点击 **Publish repository**。确认Owner是 `0xMulight`、仓库名正确；希望公开分享就取消 `Keep this code private`。点击Publish后等待确认。
+5. 完成后点击 **Publish repository**。确认Owner是 `HeyMulight`、仓库名正确；希望公开分享就取消 `Keep this code private`。点击Publish后等待确认。
 6. 在浏览器打开你的新仓库首页，确认README已显示、`docs/index.html`存在、Actions测试运行。
 
 **推荐仓库信息**
 
 - Repository name: `grok-bot-efficiency-kit`
-- Description: `One Skill, three tools: read-only BSC events, CA checks, and Grok Bot Routine usage audit. By @0xMulight.`
+- Description: `One Skill, three tools: read-only BSC events, CA checks, and Grok Bot Routine usage audit. By @HeyMulight.`
 - Topics: `grok-bot`, `bsc`, `ai-agent`, `web3`, `skill`, `webhook`, `python`, `routine`
 - License: MIT（文件已包含）
 - Default branch: `main`
