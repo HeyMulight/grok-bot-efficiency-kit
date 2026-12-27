@@ -12,6 +12,12 @@
 
 </div>
 
+![Grok Bot Efficiency Kit · Routine audit / local tools](.github/overview.svg)
+
+**先试一次**　先用示例任务做一次离线审计。对比固定轮询与事件触发的调用次数，节省次数不代表实际账单金额。
+
+[示例任务](examples/routines.example.json) · [快速上手](docs/quick-start.md)
+
 ---
 
 ## 为什么做这个？
@@ -115,7 +121,7 @@ python -m unittest discover -s tests -v
 
 ## 网页主页与仓库
 
-本仓库地址：[0xMulight/grok-bot-efficiency-kit](https://github.com/0xMulight/grok-bot-efficiency-kit)。独立静态网页主页位于 [`docs/index.html`](docs/index.html)。如需公开网页，在 GitHub `Settings → Pages` 中选择 `main` 分支和 `/docs` 目录启用；这一步需要仓库所有者手动开启。
+本仓库地址：[HeyMulight/grok-bot-efficiency-kit](https://github.com/HeyMulight/grok-bot-efficiency-kit)。独立静态网页主页位于 [`docs/index.html`](docs/index.html)。如需公开网页，在 GitHub `Settings → Pages` 中选择 `main` 分支和 `/docs` 目录启用；这一步需要仓库所有者手动开启。
 
 ## 致谢和来源
 
@@ -125,5 +131,5 @@ python -m unittest discover -s tests -v
 - [DexScreener](https://docs.dexscreener.com/)
 - [Binance Web3 Skills / token audit](https://github.com/binance/binance-skills-hub/tree/main/skills/binance-web3/query-token-audit)
 
-**作者：[@0xMulight](https://github.com/0xMulight) · MIT License · v1.0.0**  
+**作者：[@HeyMulight](https://github.com/HeyMulight) · MIT License · v1.0.0**  
 社区开源工具；与 X、xAI、Binance、BNB Chain、PancakeSwap 或 DexScreener 均无官方隶属关系。
